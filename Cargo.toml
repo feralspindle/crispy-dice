@@ -1,0 +1,15 @@
+[package]
+name = "ttrpg-dice-engine"
+version = "0.1.0"
+edition = "2021"
+description = "dice notation parser, roller, & probability engine for TTRPGs"
+license = "MIT"
+repository = "https://tangled.org/spacefrog.dev/ttrpg-dice-engine"
+keywords = ["dice", "ttrpg", "rpg", "probability", "tabletop"]
+categories = ["games", "mathematics"]
+readme = "README.md"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+rand = { version = "0.8", features = ["small_rng"] }
+thiserror = "1"
